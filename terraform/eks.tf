@@ -22,6 +22,8 @@ module "eks" {
   }
 
   access_entries = {
+
+  # GitHub Actions access
   github_actions = {
     principal_arn = "arn:aws:iam::731872836666:role/github-actions-sre-role"
 
@@ -32,6 +34,21 @@ module "eks" {
         access_scope = {
           type       = "namespace"
           namespaces = ["default"]
+        }
+      }
+    }
+  }
+
+  # Local administrator access
+  sre_admin = {
+    principal_arn = "arn:aws:iam::731872836666:root"
+
+    policy_associations = {
+      admin = {
+        policy_arn = "arn:aws:eks::aws:cluster-access-policy/AmazonEKSClusterAdminPolicy"
+
+        access_scope = {
+          type = "cluster"
         }
       }
     }
