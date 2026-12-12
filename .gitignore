@@ -1,6 +1,36 @@
+
+# Python
 venv/
+.venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-.vscode/
+
+# PyCharm
 .idea/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.exe
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars
+*.tfvars.json
+
+# AWS credentials
+.aws/
+.env
+.env.*
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
