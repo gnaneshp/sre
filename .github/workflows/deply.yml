@@ -32,10 +32,7 @@ jobs:
 
       - name: Run Unit Tests
         run: pytest -v
-      - name: Debug GitHub OIDC Claims
-        uses: github/actions-oidc-debugger@main
-        with:
-          audience: sts.amazonaws.com
+      
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
