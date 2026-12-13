@@ -19,6 +19,18 @@ module "eks" {
       max_size     = 3
       desired_size = 3
     }
+	
+	monitoring = {
+    instance_types = ["t3.medium"]
+
+    min_size     = 1
+    max_size     = 1
+    desired_size = 1
+
+    labels = {
+      workload = "monitoring"
+    }
+  }
   }
 
   access_entries = {
