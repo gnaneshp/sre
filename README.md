@@ -204,6 +204,7 @@ The workflow in `.github/workflows/deploy.yml` runs on pushes to `main`:
 The repository was observed using an **immutable OIDC subject** with owner and repository IDs. The IAM trust policy must match the actual GitHub token subject, not necessarily the name-based subject. Do not commit tokens, passwords, or AWS credentials.
 
 > The current workflow updates an **existing** `flask-app` Deployment. It does not provision EKS or automatically apply every Kubernetes manifest.
+<img width="932" height="441" alt="image" src="https://github.com/user-attachments/assets/4f3c184d-e2f5-45bf-9e6c-5bca5f3aff98" />
 
 ## 6. Monitoring with Prometheus and Grafana
 
