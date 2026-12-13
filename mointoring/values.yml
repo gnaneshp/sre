@@ -1,0 +1,45 @@
+grafana:
+  enabled: true
+
+  nodeSelector:
+    workload: monitoring
+
+  service:
+    type: ClusterIP
+
+  resources:
+    requests:
+      cpu: 50m
+      memory: 128Mi
+    limits:
+      memory: 256Mi
+
+prometheus:
+  prometheusSpec:
+    retention: 6h
+
+    nodeSelector:
+      workload: monitoring
+
+    resources:
+      requests:
+        cpu: 100m
+        memory: 256Mi
+      limits:
+        memory: 512Mi
+
+prometheusOperator:
+  nodeSelector:
+    workload: monitoring
+
+  resources:
+    requests:
+      cpu: 50m
+      memory: 64Mi
+
+kube-state-metrics:
+  nodeSelector:
+    workload: monitoring
+
+alertmanager:
+  enabled: false
