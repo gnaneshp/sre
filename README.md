@@ -245,7 +245,6 @@ kubectl port-forward -n monitoring svc/monitoring-kube-prometheus-prometheus 909
 ```
 
 Open `http://localhost:9090/targets` and confirm the Flask scrape target is **UP**.
-![Uploading image.png…]()
 
 ### Example PromQL
 
