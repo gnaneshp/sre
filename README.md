@@ -228,6 +228,8 @@ kubectl get prometheus -n monitoring
 
 The Flask `ServiceMonitor` is in the `monitoring` namespace, selects a Service labeled `app: flask-app` in `default`, and scrapes the named `http` Service port at `/metrics` every 15 seconds. The Prometheus instance selects ServiceMonitors labeled `release: monitoring`.
 
+<img width="926" height="323" alt="image" src="https://github.com/user-attachments/assets/74709ee5-d977-4e35-a654-291d7dcecc9c" />
+
 ### Grafana access
 
 ```powershell
